@@ -1,0 +1,19 @@
+################################################################################
+# igeo7WholeEarth_clean.meta - cleaned meta for DGGRID v8.x
+################################################################################
+
+dggrid_operation generate_grid
+
+dggs_type IGEO7
+dggs_res_spec 3
+
+cell_output_type KML
+cell_output_file_name outputfiles/igeo7cells
+point_output_type KML
+point_output_file_name outputfiles/igeo7pts
+densification 0
+precision 6
+kml_default_color ffff0000
+kml_name igeo7 Res 3
+kml_description www.discreteglobalgrids.org
+kml_default_width 3
